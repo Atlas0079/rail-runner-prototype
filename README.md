@@ -8,7 +8,10 @@
 
 ## 演示视频
 
-- 在线播放（GitHub Raw）：[demo-sanitized-compressed.mp4](https://raw.githubusercontent.com/Atlas0079/rail-runner-prototype/main/public/demo-sanitized-compressed.mp4)
+- 点击下方 GIF 预览可播放完整视频：
+
+[![Demo Preview](./public/demo-preview.gif)](https://raw.githubusercontent.com/Atlas0079/rail-runner-prototype/main/public/demo-sanitized-compressed.mp4)
+
 - 下载视频：[demo-sanitized-compressed.mp4](./public/demo-sanitized-compressed.mp4)
 
 ## 本地运行
